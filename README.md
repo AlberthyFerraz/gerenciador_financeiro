@@ -1,9 +1,9 @@
-# 💰 Cofrinho Dart — Meu Gerenciador Financeiro
+#  Cofrinho Dart — Meu Gerenciador Financeiro
 
-**Desafio 3 — Meu Gerenciador Financeiro**
+**Desafio 3 : Meu Gerenciador Financeiro**
 
-- **Integrantes:** _[Nome do(a) integrante 1]_ e _[Nome do(a) integrante 2]_
-- **Trilha:** _[Nome da trilha]_
+- **Integrantes:** alberthy cisthyan de Oliveira Ferraz e Anandha Helena dos Santos Ferreira
+- **Trilha:** Desenvolvimento Mobile
 
 ## Descrição
 
@@ -104,21 +104,3 @@ dart test
 > *"package_config.json did not contain its own root package"*. Basta copiar a
 > pasta para um caminho sem acentos, como `C:\projetos\gerenciador_financeiro`.
 
-## Uso de Inteligência Artificial
-
-_[Ajustem este texto com a experiência real de vocês.]_
-
-Utilizamos o Claude (IA da Anthropic) como apoio para:
-
-- sugerir a organização das pastas `lib/models`, `lib/services`, `lib/ui` e
-  `lib/utils`;
-- gerar uma primeira versão das classes, do menu e dos testes.
-
-O que adaptamos: _[ex.: nome do app, categorias, mensagens, layout do resumo]_.
-
-Como verificamos: lemos e entendemos cada arquivo, rodamos `dart analyze`
-(sem problemas), `dart test` (todos os testes passando) e executamos o
-programa várias vezes testando cadastro, listagem, filtros, remoção, resumo e
-entradas inválidas (texto no valor, valor negativo, descrição vazia, ID
-inexistente). Os testes automatizados encontraram um erro real — `NaN` e
-infinito derrubavam o programa antes da validação — que foi corrigido.
